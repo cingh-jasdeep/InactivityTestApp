@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">InactivityTestApp</string>
+    <string name="this_is_the_slideshow_app">This is the Slideshow App</string>
+    <string name="message_status">Status:%1$s</string>
+</resources>
